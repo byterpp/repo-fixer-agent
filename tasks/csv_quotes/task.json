@@ -1,0 +1,6 @@
+{
+  "id": "csv_quotes",
+  "title": "Importer breaks on names containing commas",
+  "difficulty": "medium",
+  "issue": "Importing a CSV row like `2,\"Kowalski, Jan\",jan@example.com` fails or puts \"Jan\" in the email column.\nQuoted fields (including commas and escaped double quotes \"\") must be parsed correctly.\nBlank lines should be skipped."
+}

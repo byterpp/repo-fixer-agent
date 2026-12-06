@@ -1,0 +1,6 @@
+{
+  "id": "invoice_rounding",
+  "title": "Invoice total shows 0.30000000000000004",
+  "difficulty": "medium",
+  "issue": "An invoice with items costing 0.10 and 0.20 shows a total of 0.30000000000000004.\nTotals must be exact to the cent and rounded half up (e.g. 0.125 -> 0.13).\n`total()` should return a Decimal with exactly two decimal places. Item prices may be passed as str, int or float."
+}

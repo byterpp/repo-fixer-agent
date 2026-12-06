@@ -1,0 +1,6 @@
+{
+  "id": "double_discount",
+  "title": "Discount applied twice at checkout",
+  "difficulty": "hard",
+  "issue": "A cart worth 100.00 with the code SAVE10 (10% off) is charged 81.00 instead of 90.00.\nThe discount should be applied exactly once. Shipping (9.99) is added for orders under 50.00 *after* the\ndiscount; orders of 50.00 or more ship free."
+}

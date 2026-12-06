@@ -1,0 +1,6 @@
+{
+  "id": "shared_tags",
+  "title": "Tags leak between notes",
+  "difficulty": "easy",
+  "issue": "Creating two notes without passing tags makes them share the same tag list:\nadding a tag to one note also shows it on the other."
+}

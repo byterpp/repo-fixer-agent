@@ -1,0 +1,6 @@
+{
+  "id": "pagination",
+  "title": "Second page repeats items",
+  "difficulty": "easy",
+  "issue": "`paginate(items, page=2, per_page=3)` returns items that were already on page 1.\nPages are 1-indexed: page 1 is the first page. Requesting a page past the end should return an empty list."
+}

@@ -1,0 +1,6 @@
+{
+  "id": "ttl_cache",
+  "title": "Cache entries never expire",
+  "difficulty": "medium",
+  "issue": "`TTLCache(ttl_seconds=60)` keeps returning values that were stored hours ago.\nEntries must expire after `ttl_seconds`. The clock is injectable for testing (`clock` returns seconds)."
+}

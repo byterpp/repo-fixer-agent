@@ -1,0 +1,6 @@
+{
+  "id": "leap_year",
+  "title": "February 2100 has 29 days in our calendar",
+  "difficulty": "easy",
+  "issue": "`days_in_month(2100, 2)` returns 29 but 2100 is not a leap year.\nGregorian rule: divisible by 4, except centuries, except centuries divisible by 400 (2000 is a leap year)."
+}

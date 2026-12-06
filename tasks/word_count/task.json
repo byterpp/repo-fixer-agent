@@ -1,0 +1,6 @@
+{
+  "id": "word_count",
+  "title": "Word counter treats 'Hello,' and 'hello' as different words",
+  "difficulty": "easy",
+  "issue": "`top_words(\"Hello, world! hello\")` returns [(\"Hello,\", 1), (\"world!\", 1), (\"hello\", 1)].\nCounting must be case-insensitive and ignore punctuation around words. Apostrophes inside words are kept\n(\"don't\" is one word). Ties are ordered alphabetically."
+}

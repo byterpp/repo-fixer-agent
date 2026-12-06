@@ -1,0 +1,6 @@
+{
+  "id": "slugify_feature",
+  "title": "Implement slugify() for article URLs",
+  "difficulty": "medium",
+  "issue": "`slugify()` in text_utils.py is not implemented yet (it raises NotImplementedError). Implement it:\n- lowercase, words separated by single hyphens, no leading/trailing hyphens;\n- Polish and other accented letters are transliterated: \"Za\u017c\u00f3\u0142\u0107 g\u0119\u015bl\u0105 ja\u017a\u0144\" -> \"zazolc-gesla-jazn\" (\u0142 -> l);\n- any other non-alphanumeric characters act as separators;\n- optional `max_length`: cut at a word boundary so the slug never exceeds it."
+}

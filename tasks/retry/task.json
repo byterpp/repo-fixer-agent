@@ -1,0 +1,6 @@
+{
+  "id": "retry",
+  "title": "retry() gives up too early and hides the error",
+  "difficulty": "medium",
+  "issue": "`@retry(times=3)` should call the function up to 3 times in total. Currently it only tries twice, and when\nevery attempt fails it returns None instead of raising the last exception. Only exceptions listed in\n`exceptions` should be retried; others must propagate immediately."
+}
