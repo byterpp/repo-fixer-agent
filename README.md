@@ -1,5 +1,7 @@
 # fixagent
 
+[![tests](https://github.com/byterpp/repo-fixer-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/byterpp/repo-fixer-agent/actions/workflows/ci.yml)
+
 A coding agent that fixes bugs in a repository on its own, a second agent that reviews its patches,
 and a small benchmark with hidden tests to measure how well it all works with local models
 (Qwen, Gemma… via [Ollama](https://ollama.com)).
@@ -160,7 +162,7 @@ failed, not just that it failed.
 pytest -q
 ```
 
-38 tests, no model needed. Scripted models replay fixed tool calls, which makes the whole pipeline testable
+41 tests, no model needed. Scripted models replay fixed tool calls, which makes the whole pipeline testable
 deterministically: a "perfect" agent that applies the reference solution, a **cheating agent that rewrites the
 tests** (must be caught), a reviewer that rejects and then approves (feedback must reach the coder), a reviewer
 returning garbage, a model that stops calling tools, a crashing model, path-traversal attempts and context elision.
